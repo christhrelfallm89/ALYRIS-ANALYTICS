@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
-  "capturedAt": "2026-12-06T06:23:35.830595Z",
-  "lastUpdated": "2026-12-05T18:00:47.106Z",
+  "date": "2026-12-07",
+  "capturedAt": "2026-12-07T06:34:19.345806Z",
+  "lastUpdated": "2026-12-06T18:00:43.888Z",
   "topCities": [
     "London",
     "Manchester",
@@ -9,13 +9,13 @@
   ],
   "metrics": {
     "totalStreams": 30400,
-    "totalFollowers": 3873,
+    "totalFollowers": 3878,
     "instagramFollowers": 773,
-    "tiktokFollowers": 1592,
-    "youtubeSubscribers": 596,
-    "youtubeViews": 222891,
+    "tiktokFollowers": 1593,
+    "youtubeSubscribers": 600,
+    "youtubeViews": 223868,
     "spotifyFollowers": 363,
-    "spotifyMonthlyListeners": 123,
+    "spotifyMonthlyListeners": 121,
     "facebookFollowers": 549
   }
 }
