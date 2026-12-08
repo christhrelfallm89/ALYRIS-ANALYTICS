@@ -1,7 +1,7 @@
 {
   "sheetCsvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSd-eBeAuYkde8q-AKXvkqR2r0ogPmtJMJ4pzHSBsr2AcqUcBQsQwrpmZ1ecBUxBmzZiMTwn77NoZ-s/pub?output=csv",
-  "updatedAt": "2026-12-07T06:34:19.345806Z",
-  "snapshotCount": 257,
+  "updatedAt": "2026-12-08T06:25:25.095556Z",
+  "snapshotCount": 258,
   "snapshots": [
     {
       "date": "2026-03-26",
@@ -5382,6 +5382,27 @@
         "youtubeViews": 223868,
         "spotifyFollowers": 363,
         "spotifyMonthlyListeners": 121,
+        "facebookFollowers": 549
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "capturedAt": "2026-12-08T06:25:25.095556Z",
+      "lastUpdated": "2026-12-07T18:00:49.706Z",
+      "topCities": [
+        "London",
+        "Manchester",
+        "Brisbane"
+      ],
+      "metrics": {
+        "totalStreams": 30400,
+        "totalFollowers": 3879,
+        "instagramFollowers": 775,
+        "tiktokFollowers": 1593,
+        "youtubeSubscribers": 599,
+        "youtubeViews": 226186,
+        "spotifyFollowers": 363,
+        "spotifyMonthlyListeners": 122,
         "facebookFollowers": 549
       }
     }
