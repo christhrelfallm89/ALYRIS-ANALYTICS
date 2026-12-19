@@ -1,7 +1,7 @@
 {
   "sheetCsvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSd-eBeAuYkde8q-AKXvkqR2r0ogPmtJMJ4pzHSBsr2AcqUcBQsQwrpmZ1ecBUxBmzZiMTwn77NoZ-s/pub?output=csv",
-  "updatedAt": "2026-12-18T06:22:35.946600Z",
-  "snapshotCount": 268,
+  "updatedAt": "2026-12-19T06:20:34.535006Z",
+  "snapshotCount": 269,
   "snapshots": [
     {
       "date": "2026-03-26",
@@ -5613,6 +5613,27 @@
         "youtubeViews": 237203,
         "spotifyFollowers": 365,
         "spotifyMonthlyListeners": 121,
+        "facebookFollowers": 549
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "capturedAt": "2026-12-19T06:20:34.535006Z",
+      "lastUpdated": "2026-12-18T18:00:28.776Z",
+      "topCities": [
+        "Birmingham",
+        "London",
+        "Helsinki"
+      ],
+      "metrics": {
+        "totalStreams": 30400,
+        "totalFollowers": 3915,
+        "instagramFollowers": 789,
+        "tiktokFollowers": 1598,
+        "youtubeSubscribers": 615,
+        "youtubeViews": 238285,
+        "spotifyFollowers": 364,
+        "spotifyMonthlyListeners": 119,
         "facebookFollowers": 549
       }
     }
