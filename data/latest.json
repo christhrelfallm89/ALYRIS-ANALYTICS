@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-25",
-  "capturedAt": "2026-12-25T06:24:23.333554Z",
-  "lastUpdated": "2026-12-24T18:00:47.441Z",
+  "date": "2026-12-26",
+  "capturedAt": "2026-12-26T06:21:44.424492Z",
+  "lastUpdated": "2026-12-25T18:00:17.870Z",
   "topCities": [
     "Birmingham",
     "Helsinki"
   ],
   "metrics": {
     "totalStreams": 30400,
-    "totalFollowers": 3943,
-    "instagramFollowers": 797,
-    "tiktokFollowers": 1605,
-    "youtubeSubscribers": 627,
-    "youtubeViews": 243094,
-    "spotifyFollowers": 365,
-    "spotifyMonthlyListeners": 115,
+    "totalFollowers": 3950,
+    "instagramFollowers": 801,
+    "tiktokFollowers": 1606,
+    "youtubeSubscribers": 628,
+    "youtubeViews": 245501,
+    "spotifyFollowers": 366,
+    "spotifyMonthlyListeners": 123,
     "facebookFollowers": 549
   }
 }
